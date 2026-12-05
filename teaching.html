@@ -1,34 +1,1135 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Teaching | Md Erfan</title><link rel="stylesheet" href="styles.css"></head><body>
-<header class="site-header"><div class="container nav"><a class="brand" href="index.html">Md Erfan</a><nav class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a class="active" href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="contact.html">Contact</a></nav></div></header>
-<main><section class="page-hero"><div class="container"><div class="eyebrow">Teaching Portfolio</div><h1>How I teach Computer Science</h1><p class="lead">I combine clear explanation, active problem solving, authentic software examples, and frequent feedback so students can explain, apply, and transfer what they learn.</p>
-<nav class="teaching-tabs"><a class="active" href="teaching.html">Overview</a><a href="teaching-philosophy.html">Philosophy</a><a href="sample-syllabus.html">Sample Syllabus</a><a href="sample-class.html">Sample Class</a><a href="teaching-evidence.html">Evidence</a></nav>
-<div class="quick-facts"><div class="quick-fact"><b>UG + Graduate</b><span>University CS teaching</span></div><div class="quick-fact"><b>Active learning</b><span>Problem solving and peer explanation</span></div><div class="quick-fact"><b>Authentic tasks</b><span>Real software and research examples</span></div><div class="quick-fact"><b>Assessment</b><span>Formative + summative evidence</span></div></div></div></section>
+<!doctype html>
+<html lang="en">
 
-<section class="section"><div class="container"><div class="section-heading"><div class="eyebrow">Faculty search snapshot</div><h2>Courses I am prepared and interested to teach</h2></div>
-<table class="course-table"><thead><tr><th>Course area</th><th>How I would teach it</th><th>Evidence of learning</th></tr></thead><tbody>
-<tr><td><strong>Software Engineering</strong></td><td>Case-based design, team projects, code review, architecture and testing activities.</td><td>Project milestones, design rationale, code reviews.</td></tr>
-<tr><td><strong>Software Testing / Quality Assurance</strong></td><td>Real defects, test design, debugging, coverage, test smells, CI/CD examples.</td><td>Testing assignments, defect reports, practical project.</td></tr>
-<tr><td><strong>Software Security / Cybersecurity</strong></td><td>Threat modeling, vulnerability examples, secure coding, authentic cases.</td><td>Security analyses, labs, applied assessments.</td></tr>
-<tr><td><strong>Program Analysis</strong></td><td>Mini-lectures, CFG/data-flow exercises, symbolic execution, implementation tasks.</td><td>Problem sets, coding assignments, paper discussions, project.</td></tr>
-<tr><td><strong>Database Systems</strong></td><td>Schema design, SQL practice, normalization, transactions, queries.</td><td>Labs, quizzes, database project.</td></tr>
-<tr><td><strong>Data Structures & Algorithms</strong></td><td>Worked examples, tracing, complexity analysis, implementation and comparison.</td><td>Programming tasks, explanation questions, exams.</td></tr>
-</tbody></table></div></section>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<section class="section alt"><div class="container"><div class="section-heading"><div class="eyebrow">Core teaching artifacts</div><h2>Evidence a committee can inspect quickly</h2></div><div class="artifact-links">
-<a class="artifact-link" href="teaching-philosophy.html"><span>Teaching Philosophy</span>Learning, active participation, feedback, inclusion, and transfer.</a>
-<a class="artifact-link" href="sample-syllabus.html"><span>Sample Syllabus</span>Program Analysis outcomes, assessment, topics, and alignment.</a>
-<a class="artifact-link" href="sample-class.html"><span>Sample Class Session</span>A 50-minute interactive class using bookends, overlays, and interleaves.</a>
-<a class="artifact-link" href="teaching-evidence.html"><span>Teaching Evidence</span>Experience, instructional materials, assessment, and reflection.</a>
-</div></div></section>
+  <title>Teaching | Md Erfan</title>
 
-<section class="section"><div class="container"><div class="section-heading"><h2>Teaching experience</h2></div><div class="grid two">
-<article class="card"><div class="kicker">The University of Alabama</div><h3>Teaching Assistant</h3><p><strong>Spring 2026:</strong> Program Analysis and Software Interface Design.</p><p><strong>Fall 2025:</strong> Database Systems.</p></article>
-<article class="card"><div class="kicker">University of Barishal</div><h3>Faculty teaching</h3><p>Undergraduate and graduate courses including algorithms, data structures, software engineering, software quality assurance, information systems design, technical writing, Internet of Things, and cloud computing.</p></article>
-</div></div></section>
+  <meta
+    name="description"
+    content="Teaching portfolio of Md Erfan, including teaching philosophy, courses, course design, assessment, instructional strategies, and teaching evidence."
+  >
 
-<section class="section alt"><div class="container"><div class="section-heading"><div class="eyebrow">Teaching in action</div><h2>Selected instructional materials</h2></div><div class="grid two">
-<article class="card"><h3>Developer Challenges in Software Security Testing</h3><p>Guest lecture connecting research evidence with software-security practice.</p><a class="button secondary" href="assets/SST_Developer_Challenges_Course_Presentation.pdf">View presentation</a></article>
-<article class="card"><h3>AI Bill of Materials (AIBOM)</h3><p>Guest lecture connecting AI transparency and software supply-chain security.</p><a class="button secondary" href="assets/AIBOM_Software_Security_Presentation.pdf">View presentation</a></article>
-</div></div></section></main>
-<footer class="footer"><div class="container footer-flex"><span>© 2026 Md Erfan</span><span>PhD Student & Research Assistant · The University of Alabama</span></div></footer></body></html>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #5e6a7d;
+      --primary: #8b1e2d;
+      --primary-dark: #641521;
+      --accent: #d7a23c;
+      --border: #e5e9f0;
+      --shadow: 0 14px 40px rgba(23, 32, 51, .08);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* =========================
+       MAIN HEADER
+       ========================= */
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, .97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: .94rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* =========================
+       HERO
+       ========================= */
+
+    .page-hero {
+      padding: 62px 0 44px;
+      background:
+        linear-gradient(
+          135deg,
+          #ffffff 0%,
+          #fafbfd 62%,
+          #f5e9eb 100%
+        );
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .13em;
+      font-weight: 800;
+      font-size: .78rem;
+      color: var(--primary);
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      line-height: 1.04;
+      letter-spacing: -.045em;
+      margin: .25em 0 .2em;
+    }
+
+    h2 {
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      line-height: 1.2;
+      margin: 0 0 .75em;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      line-height: 1.35;
+      margin: .2em 0 .45em;
+    }
+
+    .lead {
+      max-width: 820px;
+      color: var(--muted);
+      font-size: 1.17rem;
+      margin-bottom: 0;
+    }
+
+    /* =========================
+       TEACHING SUBNAV
+       ========================= */
+
+    .teaching-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 28px;
+    }
+
+    .teaching-tabs a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 15px;
+      background: #ffffff;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: .9rem;
+      font-weight: 750;
+      transition: all .2s ease;
+    }
+
+    .teaching-tabs a:hover {
+      color: var(--primary);
+      background: #f4e9eb;
+      border-color: #dbc3c7;
+      text-decoration: none;
+    }
+
+    .teaching-tabs a.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* =========================
+       QUICK FACTS
+       ========================= */
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .quick-fact {
+      background: rgba(255,255,255,.95);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 17px;
+      box-shadow: 0 5px 18px rgba(23,32,51,.035);
+    }
+
+    .quick-fact b {
+      display: block;
+      color: var(--primary);
+      font-size: 1.15rem;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .quick-fact span {
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    /* =========================
+       GENERAL SECTIONS
+       ========================= */
+
+    .section {
+      padding: 66px 0;
+    }
+
+    .section.alt {
+      background: #ffffff;
+    }
+
+    .section-heading {
+      max-width: 820px;
+      margin-bottom: 28px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    /* =========================
+       COURSE TABLE
+       ========================= */
+
+    .table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(23,32,51,.04);
+    }
+
+    .course-table {
+      width: 100%;
+      min-width: 820px;
+      border-collapse: separate;
+      border-spacing: 0;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .course-table th,
+    .course-table td {
+      padding: 15px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .course-table th {
+      background: #f5f7fa;
+      color: var(--text);
+      font-size: .88rem;
+      text-transform: uppercase;
+      letter-spacing: .035em;
+    }
+
+    .course-table td {
+      color: var(--muted);
+    }
+
+    .course-table td strong {
+      color: var(--text);
+    }
+
+    .course-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .course-table tbody tr:hover {
+      background: #fcfcfd;
+    }
+
+    /* =========================
+       ARTIFACT LINKS
+       ========================= */
+
+    .artifact-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .artifact-link {
+      display: block;
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 5px 18px rgba(23,32,51,.035);
+      transition: all .2s ease;
+    }
+
+    .artifact-link:hover {
+      text-decoration: none;
+      transform: translateY(-2px);
+      border-color: #cfd5df;
+      box-shadow: 0 10px 28px rgba(23,32,51,.07);
+    }
+
+    .artifact-link span {
+      display: block;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    /* =========================
+       GRID + CARDS
+       ========================= */
+
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .grid.two {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 6px 22px rgba(23,32,51,.045);
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .kicker {
+      text-transform: uppercase;
+      letter-spacing: .09em;
+      font-size: .76rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    /* =========================
+       BUTTON
+       ========================= */
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      margin-top: 8px;
+      border-radius: 9px;
+      font-weight: 750;
+      border: 1px solid var(--primary);
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .button:hover {
+      background: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .button.secondary {
+      background: #ffffff;
+      color: var(--primary);
+    }
+
+    .button.secondary:hover {
+      background: #f4e9eb;
+      color: var(--primary-dark);
+    }
+
+    /* =========================
+       EXPERIENCE
+       ========================= */
+
+    .experience-note {
+      margin-top: 20px;
+      padding: 17px 19px;
+      background: #fff9eb;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      color: #57544c;
+    }
+
+    /* =========================
+       FOOTER
+       ========================= */
+
+    .footer {
+      padding: 34px 0;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .footer-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* =========================
+       RESPONSIVE
+       ========================= */
+
+    @media (max-width: 950px) {
+
+      .quick-facts {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+    }
+
+    @media (max-width: 860px) {
+
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        gap: 10px 15px;
+      }
+
+      .grid.two,
+      .artifact-links {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .container {
+        width: calc(100% - 28px);
+      }
+
+      .page-hero {
+        padding: 44px 0 34px;
+      }
+
+      h1 {
+        font-size: 2.3rem;
+      }
+
+      .section {
+        padding: 46px 0;
+      }
+
+      .quick-facts {
+        grid-template-columns: 1fr;
+      }
+
+      .teaching-tabs {
+        gap: 7px;
+      }
+
+      .teaching-tabs a {
+        padding: 8px 11px;
+        font-size: .84rem;
+      }
+
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <!-- =========================
+       MAIN NAVIGATION
+       ========================= -->
+
+  <header class="site-header">
+
+    <div class="container nav">
+
+      <a class="brand" href="index.html">
+        Md Erfan
+      </a>
+
+      <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+
+        <a class="active" href="teaching.html">
+          Teaching
+        </a>
+
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+
+    <!-- =========================
+         HERO
+         ========================= -->
+
+    <section class="page-hero">
+
+      <div class="container">
+
+        <div class="eyebrow">
+          Teaching Portfolio
+        </div>
+
+        <h1>
+          How I Teach Computer Science
+        </h1>
+
+        <p class="lead">
+          I combine clear explanation, active problem solving,
+          authentic software examples, and frequent feedback so
+          students can explain, apply, and transfer what they learn.
+        </p>
+
+
+        <nav
+          class="teaching-tabs"
+          aria-label="Teaching portfolio sections"
+        >
+
+          <a class="active" href="teaching.html">
+            Overview
+          </a>
+
+          <a href="teaching-philosophy.html">
+            Philosophy
+          </a>
+
+          <a href="sample-syllabus.html">
+            Sample Syllabus
+          </a>
+
+          <a href="sample-class.html">
+            Sample Class
+          </a>
+
+          <a href="teaching-evidence.html">
+            Evidence
+          </a>
+
+        </nav>
+
+
+        <div class="quick-facts">
+
+          <div class="quick-fact">
+            <b>Undergraduate + Graduate</b>
+            <span>University-level Computer Science teaching</span>
+          </div>
+
+          <div class="quick-fact">
+            <b>Active Learning</b>
+            <span>Problem solving, discussion, and peer explanation</span>
+          </div>
+
+          <div class="quick-fact">
+            <b>Authentic Tasks</b>
+            <span>Real software, technical problems, and research examples</span>
+          </div>
+
+          <div class="quick-fact">
+            <b>Assessment</b>
+            <span>Formative and summative evidence of learning</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         COURSES I CAN TEACH
+         ========================= -->
+
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="eyebrow">
+            Faculty Search Snapshot
+          </div>
+
+          <h2>
+            Courses I am prepared and interested to teach
+          </h2>
+
+          <p>
+            My teaching experience and research background prepare me
+            to contribute across core software engineering,
+            programming, security, and software-analysis courses.
+          </p>
+
+        </div>
+
+
+        <div class="table-wrapper">
+
+          <table class="course-table">
+
+            <thead>
+
+              <tr>
+                <th>Course Area</th>
+                <th>How I Would Teach It</th>
+                <th>Evidence of Learning</th>
+              </tr>
+
+            </thead>
+
+
+            <tbody>
+
+              <tr>
+
+                <td>
+                  <strong>Software Engineering</strong>
+                </td>
+
+                <td>
+                  Case-based design, team projects, code review,
+                  architecture activities, requirements, and testing.
+                </td>
+
+                <td>
+                  Project milestones, design rationale,
+                  code reviews, and technical presentations.
+                </td>
+
+              </tr>
+
+
+              <tr>
+
+                <td>
+                  <strong>
+                    Software Testing / Quality Assurance
+                  </strong>
+                </td>
+
+                <td>
+                  Real defects, test design, debugging,
+                  coverage, test smells, and CI/CD examples.
+                </td>
+
+                <td>
+                  Testing assignments, defect reports,
+                  practical exercises, and semester projects.
+                </td>
+
+              </tr>
+
+
+              <tr>
+
+                <td>
+                  <strong>
+                    Software Security / Cybersecurity
+                  </strong>
+                </td>
+
+                <td>
+                  Threat modeling, vulnerability examples,
+                  secure coding, security testing, and
+                  authentic case studies.
+                </td>
+
+                <td>
+                  Security analyses, labs,
+                  vulnerability exercises, and applied assessments.
+                </td>
+
+              </tr>
+
+
+              <tr>
+
+                <td>
+                  <strong>Program Analysis</strong>
+                </td>
+
+                <td>
+                  Mini-lectures combined with CFG and data-flow
+                  exercises, symbolic execution, peer explanation,
+                  and implementation tasks.
+                </td>
+
+                <td>
+                  Problem sets, coding assignments,
+                  paper discussions, exams, and projects.
+                </td>
+
+              </tr>
+
+
+              <tr>
+
+                <td>
+                  <strong>Database Systems</strong>
+                </td>
+
+                <td>
+                  Schema design, SQL practice,
+                  normalization, transactions,
+                  query processing, and applied examples.
+                </td>
+
+                <td>
+                  SQL labs, quizzes, design activities,
+                  and a database project.
+                </td>
+
+              </tr>
+
+
+              <tr>
+
+                <td>
+                  <strong>
+                    Data Structures & Algorithms
+                  </strong>
+                </td>
+
+                <td>
+                  Worked examples, tracing,
+                  complexity analysis, implementation,
+                  visualization, and comparison of alternatives.
+                </td>
+
+                <td>
+                  Programming assignments,
+                  explanation questions,
+                  problem-solving exercises, and exams.
+                </td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CORE ARTIFACTS
+         ========================= -->
+
+    <section class="section alt">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="eyebrow">
+            Core Teaching Artifacts
+          </div>
+
+          <h2>
+            Evidence a search committee can inspect quickly
+          </h2>
+
+          <p>
+            These materials demonstrate how my teaching beliefs
+            translate into course design, classroom instruction,
+            assessment, and reflection.
+          </p>
+
+        </div>
+
+
+        <div class="artifact-links">
+
+
+          <a
+            class="artifact-link"
+            href="teaching-philosophy.html"
+          >
+
+            <span>
+              Teaching Philosophy
+            </span>
+
+            My approach to learning, active participation,
+            feedback, inclusion, authentic problems,
+            and transfer.
+
+          </a>
+
+
+
+          <a
+            class="artifact-link"
+            href="sample-syllabus.html"
+          >
+
+            <span>
+              Sample Syllabus / Course Design
+            </span>
+
+            A Program Analysis course showing learning outcomes,
+            assessments, instructional activities,
+            topic progression, and alignment.
+
+          </a>
+
+
+
+          <a
+            class="artifact-link"
+            href="sample-class.html"
+          >
+
+            <span>
+              Sample Class Session
+            </span>
+
+            A 50-minute interactive technical lesson using
+            bookends, overlays, interleaves,
+            guided practice, and formative assessment.
+
+          </a>
+
+
+
+          <a
+            class="artifact-link"
+            href="teaching-evidence.html"
+          >
+
+            <span>
+              Evidence of Teaching Competence
+            </span>
+
+            Teaching experience, instructional strategies,
+            assessment practices, sample materials,
+            and reflective improvement.
+
+          </a>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         EXPERIENCE
+         ========================= -->
+
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="eyebrow">
+            Experience
+          </div>
+
+          <h2>
+            University Teaching Experience
+          </h2>
+
+        </div>
+
+
+        <div class="grid two">
+
+
+          <article class="card">
+
+            <div class="kicker">
+              The University of Alabama
+            </div>
+
+            <h3>
+              Teaching Assistant
+            </h3>
+
+            <p>
+              <strong>Spring 2026:</strong>
+              Program Analysis and Software Interface Design.
+            </p>
+
+            <p>
+              <strong>Fall 2025:</strong>
+              Database Systems.
+            </p>
+
+            <p>
+              My responsibilities included supporting instruction,
+              helping students with technical concepts,
+              assignments, assessment, grading,
+              and answering student questions.
+            </p>
+
+          </article>
+
+
+
+          <article class="card">
+
+            <div class="kicker">
+              University of Barishal
+            </div>
+
+            <h3>
+              Lecturer & Assistant Professor
+            </h3>
+
+            <p>
+              I taught undergraduate and graduate Computer Science
+              courses including Computer Algorithms,
+              Data Structures, Software Engineering,
+              Software Quality Assurance,
+              Information Systems Design,
+              Technical Writing,
+              Internet of Things,
+              Cloud Computing,
+              Mathematical Analysis for Computer Science,
+              and Numerical Methods.
+            </p>
+
+          </article>
+
+
+        </div>
+
+
+        <div class="experience-note">
+
+          <strong>
+            Teaching approach:
+          </strong>
+
+          Across these courses, I emphasize clear explanation,
+          worked examples, guided practice,
+          opportunities for student questions,
+          authentic computing problems,
+          and assessment aligned with learning outcomes.
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         TEACHING MATERIALS
+         ========================= -->
+
+    <section class="section alt">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="eyebrow">
+            Teaching in Action
+          </div>
+
+          <h2>
+            Selected Instructional Materials
+          </h2>
+
+          <p>
+            These guest lectures illustrate how I connect current
+            Computer Science research with classroom learning.
+          </p>
+
+        </div>
+
+
+        <div class="grid two">
+
+
+          <article class="card">
+
+            <div class="kicker">
+              Software Security
+            </div>
+
+            <h3>
+              Developer Challenges in Software Security Testing
+            </h3>
+
+            <p>
+              A guest lecture connecting empirical
+              software-engineering research with practical
+              challenges developers encounter when performing
+              software security testing.
+            </p>
+
+            <a
+              class="button secondary"
+              href="assets/SST_Developer_Challenges_Course_Presentation.pdf"
+              target="_blank"
+            >
+              View Presentation
+            </a>
+
+          </article>
+
+
+
+          <article class="card">
+
+            <div class="kicker">
+              AI & Software Security
+            </div>
+
+            <h3>
+              AI Bill of Materials (AIBOM)
+            </h3>
+
+            <p>
+              A guest lecture connecting AI transparency,
+              model documentation,
+              software supply-chain security,
+              and emerging AI engineering practices.
+            </p>
+
+            <a
+              class="button secondary"
+              href="assets/AIBOM_Software_Security_Presentation.pdf"
+              target="_blank"
+            >
+              View Presentation
+            </a>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+
+  <footer class="footer">
+
+    <div class="container footer-flex">
+
+      <span>
+        © 2026 Md Erfan
+      </span>
+
+      <span>
+        PhD Student & Research Assistant ·
+        The University of Alabama
+      </span>
+
+    </div>
+
+  </footer>
+
+
+</body>
+
+</html>
